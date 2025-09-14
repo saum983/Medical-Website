@@ -23,5 +23,3 @@ A modern, responsive, and user-friendly **medical website frontend** designed to
 - **Responsive Assets** – Images, icons, and animations optimized for performance.
 
 ---
-
-Feel free to explore, experiment, and contribute!
